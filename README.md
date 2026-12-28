@@ -4,7 +4,7 @@
 
 This project demonstrates practical Open-Source Intelligence (OSINT) and information gathering techniques using Maltego Community Edition and Shodan.
 
-The work was conducted as part of cybersecurity training and focuses on domain reconnaissance, DNS information discovery, and internet-exposed device enumeration.
+The work was conducted as part of cybersecurity training and focuses on domain reconnaissance, DNS information discovery, and analysis of internet-exposed device search results.
 
 ## Tools Used
 
@@ -28,7 +28,7 @@ Key findings included:
 - Resolved IP address for `www.itsecgames.com`: `81.82.245.81`
 - Domain-related DNS entities and subdomains.
 
-### 2. Internet-Exposed Device Enumeration Using Shodan
+### 2. Internet-Exposed Device Search Using Shodan
 
 Search query:
 
@@ -40,12 +40,19 @@ The search was used to explore Shodan's device discovery capabilities and examin
 
 Results displayed in the captured report: **667**.
 
-Note: This number represents the results displayed in the captured search and does not establish the number of unique or currently active devices.
+This number represents the results displayed in the captured search and does not establish the number of unique or currently active devices.
+
+## Documentation
+
+[Download the OSINT Information Gathering Report (PDF)](information_gathering_osint_results.pdf)
 
 ## Repository Structure
 
-- `report/`: Final project report.
-- `evidence/`: Supporting screenshots and visual evidence.
+```text
+osint-information-gathering/
+├── README.md
+└── information_gathering_osint_results.pdf
+```
 
 ## Learning Outcomes
 
